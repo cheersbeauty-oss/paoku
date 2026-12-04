@@ -1,0 +1,88 @@
+# ============================================
+# paoku 仓库 .gitignore 建议版
+# 基于团结/Unity 标准模板 + 缓存/日志/预处理脚本规则
+# ============================================
+
+# --- 团结/Unity 引擎生成目录 ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# --- 缓存 / 临时文件 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+.parcel-cache/
+.npm/
+node_modules/
+.gradle/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.user
+*.userprefs
+
+# --- 日志 ---
+*.log
+logs/
+log/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+crashlytics-build.properties
+sysinfo.txt
+
+# --- 预处理 CLI 脚本 / 本地工具脚本 ---
+# 若这些脚本需要纳入版本管理，删掉对应行即可
+/preprocess/
+/preprocessing/
+/scripts/preprocess/
+/tools/preprocess/
+/tools/cli/
+/cli/
+*.local.js
+*.local.py
+*.local.sh
+*.gen.js
+*.gen.py
+
+# --- 编辑器 / IDE ---
+.vs/
+.idea/
+.vscode/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- 构建产物 ---
+*.apk
+*.aab
+*.unitypackage
+*.app
+ExportedObj/
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# --- 大体积游戏素材 ---
+# 默认纳入版本管理；如仓库体积过大，可取消注释下面几行
+# *.mp4
+# *.zip
