@@ -1,0 +1,737 @@
+{
+ "code": 0,
+ "message": "ok",
+ "data": {
+  "root_shot_id": "shot_001",
+  "chapters": [
+   {
+    "id": "sb_ch_01",
+    "title": "跑哪儿去·前引",
+    "summary": "病房醒来、拔针出逃、搭上86路，空车驶入深渊，强光后落入森林中的彩色人行横道——跑酷起点。",
+    "description": "",
+    "cover_image_asset_id": null,
+    "cover_url": "",
+    "effective_cover_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_cffc7bc22a8a4638b61e15d8f3e2a4c9.png",
+    "start_episode_id": "ED196E",
+    "start_shot_id": "shot_001",
+    "episodes": [
+     {
+      "id": "ED196E",
+      "title": "",
+      "description": "",
+      "playback_mode": "video",
+      "cover_image_asset_id": null,
+      "cover_url": "",
+      "effective_cover_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_cffc7bc22a8a4638b61e15d8f3e2a4c9.png",
+      "shot_ids": [
+       "shot_001",
+       "shot_002",
+       "shot_003",
+       "shot_004",
+       "shot_005",
+       "shot_006",
+       "shot_007",
+       "shot_008",
+       "shot_009",
+       "shot_010"
+      ]
+     },
+     {
+      "id": "EE1E3B",
+      "title": "",
+      "description": "",
+      "playback_mode": "video",
+      "cover_image_asset_id": null,
+      "cover_url": "",
+      "effective_cover_url": "",
+      "shot_ids": [
+       "shot_011",
+       "shot_012",
+       "shot_013",
+       "shot_014",
+       "shot_015",
+       "shot_016",
+       "shot_017",
+       "shot_018",
+       "shot_019",
+       "shot_020"
+      ]
+     },
+     {
+      "id": "E94EE8",
+      "title": "",
+      "description": "",
+      "playback_mode": "video",
+      "cover_image_asset_id": null,
+      "cover_url": "",
+      "effective_cover_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_d921db506d73428a950d93facd9e4e1c.png",
+      "shot_ids": [
+       "shot_021",
+       "shot_022",
+       "shot_023",
+       "shot_024",
+       "shot_025",
+       "shot_026",
+       "shot_027",
+       "shot_028",
+       "shot_029",
+       "shot_030"
+      ]
+     }
+    ]
+   }
+  ],
+  "shots": [
+   {
+    "id": "shot_001",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "悬着的一滴",
+    "image_asset_id": "img_cffc7bc22a8a4638b61e15d8f3e2a4c9",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_cffc7bc22a8a4638b61e15d8f3e2a4c9.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_baec478ac7bc41509e9d8fb53d5b2cfe.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_002",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_pulse_oximeter"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_002",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "白墙白灯白被单",
+    "image_asset_id": "img_62702fe3853e47b4af7151ead1d2985d",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_62702fe3853e47b4af7151ead1d2985d.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_57ff05ea84fe407695ae8eabef65d6b2.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_003",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_pulse_oximeter"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_003",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "它跟我一样，也不着急",
+    "image_asset_id": "img_32ed1c27fe0f4de7ad26b7c3003d4f1c",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_32ed1c27fe0f4de7ad26b7c3003d4f1c.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_004",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist",
+     "neighbor_patient"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_pulse_oximeter"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_004",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "光爬墙·白到红",
+    "image_asset_id": "img_17ad520d513c4cbfbf826657fabadd95",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_17ad520d513c4cbfbf826657fabadd95.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_e316a76258de40029c78afb5107f871d.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_005",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist",
+     "neighbor_patient"
+    ],
+    "prop_ids": [],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_005",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "光爬墙·红褪灰来",
+    "image_asset_id": "img_698028e5eea64a6b872bbd2d549c7fbf",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_698028e5eea64a6b872bbd2d549c7fbf.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_e1ea4bd9e62d465791217da2d946e924.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_006",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist",
+     "duty_nurse"
+    ],
+    "prop_ids": [],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_006",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "爸：还好吗？",
+    "image_asset_id": "img_411c67c2a504479685731c932c3a1e81",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_411c67c2a504479685731c932c3a1e81.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_424352d966c84a149ca8430eff945e58.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_007",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_phone",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_007",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "扣下",
+    "image_asset_id": "img_ce33e54fbad840ed9cf6568c908ec294",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_ce33e54fbad840ed9cf6568c908ec294.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_008",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_phone",
+     "prop_pulse_oximeter",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_008",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "浓墨背影，脚麻",
+    "image_asset_id": "img_ff76742e3bfa4f07ad098effd72e8b8b",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_ff76742e3bfa4f07ad098effd72e8b8b.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_f045fccb141e4e4e849b95f10122e2e2.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_009",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_009",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "起身，看门",
+    "image_asset_id": "img_cbd7218934524b45b60b62ce2a1a38b1",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_cbd7218934524b45b60b62ce2a1a38b1.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_010",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_phone",
+     "prop_pulse_oximeter"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_010",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "ED196E",
+    "title": "大爷我不干了",
+    "image_asset_id": "img_e29ba6d45ff34d26b11c115fbc0e629c",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_e29ba6d45ff34d26b11c115fbc0e629c.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_e1109e85186445ffb57cfa9c39c66226.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_011",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_pulse_oximeter"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_011",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "长鸣，没人来",
+    "image_asset_id": null,
+    "image_url": "",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_012",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist",
+     "neighbor_patient",
+     "duty_nurse"
+    ],
+    "prop_ids": [
+     "prop_pulse_oximeter",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_012",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "手机留下",
+    "image_asset_id": null,
+    "image_url": "",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_013",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_phone",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_ward"
+    ]
+   },
+   {
+    "id": "shot_013",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "走廊，电梯",
+    "image_asset_id": "img_e5d3cfc941a847878d14ce6a4220ef8f",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_e5d3cfc941a847878d14ce6a4220ef8f.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_014",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_hospital_corridor_er"
+    ]
+   },
+   {
+    "id": "shot_014",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "人群从他身边漏过去",
+    "image_asset_id": null,
+    "image_url": "",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_015",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_hospital_corridor_er"
+    ]
+   },
+   {
+    "id": "shot_015",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "回望医院",
+    "image_asset_id": null,
+    "image_url": "",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_016",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_hospital_corridor_er",
+     "scene_hospital_gate_crosswalk"
+    ]
+   },
+   {
+    "id": "shot_016",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "踩上第一格",
+    "image_asset_id": "img_cfc23acecd5d4437bf3c76d08497fa5c",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_cfc23acecd5d4437bf3c76d08497fa5c.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_017",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [],
+    "scene_ids": [
+     "scene_hospital_gate_crosswalk"
+    ]
+   },
+   {
+    "id": "shot_017",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "往左，往右，停两秒",
+    "image_asset_id": "img_9ad71645f2174650ac6c950e97146f1e",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_9ad71645f2174650ac6c950e97146f1e.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_018",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [],
+    "scene_ids": [
+     "scene_hospital_gate_crosswalk"
+    ]
+   },
+   {
+    "id": "shot_018",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "双数，就它了",
+    "image_asset_id": "img_19a2abefb7ff4c4da7f8b12afedcc05c",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_19a2abefb7ff4c4da7f8b12afedcc05c.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_019",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86"
+    ],
+    "scene_ids": [
+     "scene_taoyuan_f_busstop"
+    ]
+   },
+   {
+    "id": "shot_019",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "上车请扫码",
+    "image_asset_id": null,
+    "image_url": "",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_020",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_020",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "EE1E3B",
+    "title": "靠窗，门合上",
+    "image_asset_id": null,
+    "image_url": "",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_021",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_021",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "一站一站，眼皮往下坠",
+    "image_asset_id": "img_d921db506d73428a950d93facd9e4e1c",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_d921db506d73428a950d93facd9e4e1c.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_022",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_022",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "算账",
+    "image_asset_id": "img_573d66942f0745feb94246c0e0f50a68",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_573d66942f0745feb94246c0e0f50a68.png",
+    "video_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/videos/vid_5f67b8fca2a84069beefc34cfc73eb5c.mp4",
+    "flow": "natural",
+    "next_shot_id": "shot_023",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_bus_86"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_023",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "玻璃里的巷口",
+    "image_asset_id": "img_5e489d1ea25146918898b387c90da67a",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_5e489d1ea25146918898b387c90da67a.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_024",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_024",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "这回车都开了",
+    "image_asset_id": "img_faaa971f29584d99ab34542ef88ac5cf",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_faaa971f29584d99ab34542ef88ac5cf.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_025",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_025",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "空车，深渊",
+    "image_asset_id": "img_dcb1ec7022b44749a8b186ec1e45ad99",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_dcb1ec7022b44749a8b186ec1e45ad99.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_026",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_026",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "落下一个",
+    "image_asset_id": "img_f60b4ab6119e4fee91719d2a3c144dcc",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_f60b4ab6119e4fee91719d2a3c144dcc.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_027",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_027",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "没人开车",
+    "image_asset_id": "img_ddcbfc9521dc4886ad69943cbf1437b6",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_ddcbfc9521dc4886ad69943cbf1437b6.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_028",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin"
+    ]
+   },
+   {
+    "id": "shot_028",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "强光吞没",
+    "image_asset_id": "img_ec3321cc8e2c4f8c9f3a261531bde686",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_ec3321cc8e2c4f8c9f3a261531bde686.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_029",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_bus_86",
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_bus86_cabin",
+     "scene_forest_crosswalk"
+    ]
+   },
+   {
+    "id": "shot_029",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "丁达尔，和那条路",
+    "image_asset_id": "img_2fe36cd4d5af4043a270ec83dfc977e0",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_2fe36cd4d5af4043a270ec83dfc977e0.png",
+    "video_url": "",
+    "flow": "natural",
+    "next_shot_id": "shot_030",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip"
+    ],
+    "scene_ids": [
+     "scene_forest_crosswalk"
+    ]
+   },
+   {
+    "id": "shot_030",
+    "chapter_id": "sb_ch_01",
+    "episode_id": "E94EE8",
+    "title": "迈出去",
+    "image_asset_id": "img_81cfe38180d1449cb15878eceac8c65e",
+    "image_url": "https://d1ejf6z1xbl1la.cloudfront.net/agent-runtime/api/assets/projects/project_9585252fb2ef47e2b771a09f66b25521/assets/images/img_81cfe38180d1449cb15878eceac8c65e.png",
+    "video_url": "",
+    "flow": "ending",
+    "next_shot_id": "",
+    "branch_shot_ids": [],
+    "character_ids": [
+     "protagonist"
+    ],
+    "prop_ids": [
+     "prop_iv_drip",
+     "prop_pulse_oximeter"
+    ],
+    "scene_ids": [
+     "scene_forest_crosswalk"
+    ]
+   }
+  ]
+ }
+}

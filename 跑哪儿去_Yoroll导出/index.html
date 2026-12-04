@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《跑哪儿去》· Yoroll 项目导出</title>
+<style>
+:root{--bg:#0d0f14;--card:#161a22;--line:#242b36;--txt:#e8ecf3;--dim:#8b96a8;--acc:#6ee7b7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.6 -apple-system,"PingFang SC","Helvetica Neue",sans-serif}
+header{padding:48px 32px 28px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#141926,transparent)}
+h1{margin:0 0 8px;font-size:30px;letter-spacing:.5px}
+h1 small{color:var(--dim);font-size:14px;font-weight:400;margin-left:10px}
+.meta{color:var(--dim);font-size:13px}
+.meta code{color:#9db2d0}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:12px 32px;background:rgba(13,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav a{color:var(--txt);text-decoration:none;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+nav a:hover{border-color:var(--acc);color:var(--acc)}
+section{padding:36px 32px}
+h2{margin:0 0 4px;font-size:20px}
+.sub{color:var(--dim);font-size:13px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.media{background:#000;aspect-ratio:9/16;display:flex;align-items:center;justify-content:center}
+.media img,.media video{width:100%;height:100%;object-fit:contain;display:block}
+.pending{color:var(--dim);font-size:12px;text-align:center;line-height:1.8}
+.meta{padding:12px 14px 16px}
+.row{display:flex;align-items:baseline;gap:8px}
+.num{color:var(--acc);font-size:12px;font-weight:600;letter-spacing:1px}
+h3{margin:0;font-size:15px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 8px}
+.tags span{font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.tags .badge{color:#0d0f14;background:var(--acc);border-color:var(--acc);font-weight:600}
+.tags .badge.img{background:#7dd3fc;border-color:#7dd3fc}
+p{margin:0;color:#b9c3d3;font-size:13px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pic{background:#0a0c10;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pic img{width:100%;height:100%;display:block}
+.pic.portrait{aspect-ratio:3/4} .pic.portrait img{object-fit:contain}
+.pic.square{aspect-ratio:1/1} .pic.square img{object-fit:contain}
+.pic.wide{aspect-ratio:16/9} .pic.wide img{object-fit:cover}
+figcaption{padding:8px 10px;font-size:12px;display:flex;flex-direction:column;gap:2px}
+figcaption span{color:var(--dim);font-size:11px}
+footer{padding:28px 32px 60px;color:var(--dim);font-size:12px;border-top:1px solid var(--line)}
+</style></head><body>
+<header>
+  <h1>《跑哪儿去》<small>Yoroll 项目导出</small></h1>
+  <div class="meta">项目 id <code>project_9585252fb2ef47e2b771a09f66b25521</code> ｜ 30 个分镜 · 3 个角色 · 4 件道具 · 6 个场景 ｜ 导出于 2026-12-01</div>
+</header>
+<nav><a href="01%20%E6%96%87%E6%A1%88/01 策划案.md">01 策划案</a>
+<a href="01%20%E6%96%87%E6%A1%88/02 故事大纲.md">02 故事大纲</a>
+<a href="01%20%E6%96%87%E6%A1%88/03 剧本.md">03 剧本</a>
+<a href="01%20%E6%96%87%E6%A1%88/04 角色设定.md">04 角色设定</a>
+<a href="01%20%E6%96%87%E6%A1%88/05 道具设定.md">05 道具设定</a>
+<a href="01%20%E6%96%87%E6%A1%88/06 场景设定.md">06 场景设定</a>
+<a href="01%20%E6%96%87%E6%A1%88/07 分镜脚本.md">07 分镜脚本</a>
+<a href="01%20%E6%96%87%E6%A1%88/08 生成提示词.md">08 生成提示词</a><a href="README.md">README</a></nav>
+<section id="shots">
+  <h2>分镜</h2>
+  <div class="sub">按 shot_001 → shot_030；有视频的优先显示视频，未生成的标注在卡片内。</div>
+  <div class="grid">
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜001_悬着的一滴.jpg"><source src="03%20视频/分镜001_悬着的一滴.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">001</span><h3>悬着的一滴</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge">视频</span></div>
+    <p>全片开场三秒钩子。画面只有吊瓶底部与滴管，一滴药挂着不落；血氧仪的「滴」声比画面先到，旁白低声开口。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜002_白墙白灯白被单.jpg"><source src="03%20视频/分镜002_白墙白灯白被单.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">002</span><h3>白墙白灯白被单</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge">视频</span></div>
+    <p>从药滴切到他的脸：仰躺枕上，迷蒙睁眼，看见的只有白。身体不动，只有眼珠转向床边吊瓶，把上一镜的「那一滴」接到他的视线里。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><img src="02%20图片/分镜003_它跟我一样，也不着急.png" alt="它跟我一样，也不着急" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">003</span><h3>它跟我一样，也不着急</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge img">图片</span></div>
+    <p>中景交代空间：窗边床位、吊瓶架、隔帘。他坐起来，弓背坐在床沿，和吊瓶隔着半臂对视——一人一瓶，都不着急。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜004_光爬墙·白到红.jpg"><source src="03%20视频/分镜004_光爬墙·白到红.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">004</span><h3>光爬墙·白到红</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge">视频</span></div>
+    <p>用光交代时间。固定机位，光斑单向移动、色温由白到黄到红；呼噜停了又起，走廊推车辘辘远去。他只是画面边缘一个不动的轮廓。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜005_光爬墙·红褪灰来.jpg"><source src="03%20视频/分镜005_光爬墙·红褪灰来.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">005</span><h3>光爬墙·红褪灰来</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge">视频</span></div>
+    <p>延时后半段，镜头缓慢上摇跟光上天花板，再落到他的侧脸：世界的声音都在门外热闹，他唯一的反应是鼻翼动了一下。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜006_爸：还好吗？.jpg"><source src="03%20视频/分镜006_爸：还好吗？.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">006</span><h3>爸：还好吗？</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge">视频</span></div>
+    <p>过肩近景，手机屏幕成为灰暗病房里唯一的亮源。父亲三个字后面是妈的图、养生文、红包。他的拇指悬着——一个想回又不肯回的停顿。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><img src="02%20图片/分镜007_扣下.png" alt="扣下" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">007</span><h3>扣下</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_01</span>
+      <span class="badge img">图片</span></div>
+    <p>决定性动作：他亲手掐断和外界唯一的线。近景俯拍被子上的手机，光圈熄灭，世界隔了一层玻璃。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜008_浓墨背影，脚麻.jpg"><source src="03%20视频/分镜008_浓墨背影，脚麻.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">008</span><h3>浓墨背影，脚麻</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_02</span>
+      <span class="badge">视频</span></div>
+    <p>sc_02开场。剪影中景交代他坐太久的身体代价，旁白把吊瓶见底、护士要来换药的倒计时说出来——压力第一次落到身体上。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><img src="02%20图片/分镜009_起身，看门.png" alt="起身，看门" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">009</span><h3>起身，看门</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_02</span>
+      <span class="badge img">图片</span></div>
+    <p>从坐到站，身体第一次主动动起来。视线从吊瓶转到门口，确认出逃的通道空着；旁白自嘲「活得跟个离休的似的」。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 1 集 一滴，一个下午">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜010_大爷我不干了.jpg"><source src="03%20视频/分镜010_大爷我不干了.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">010</span><h3>大爷我不干了</h3></div>
+    <div class="tags"><span>第 1 集 一滴，一个下午</span> <span>sc_02</span>
+      <span class="badge">视频</span></div>
+    <p>全片第一个转折：决定逃。近景对准左手背，嫌恶地拔针，血只给胶布和手背，不拍针眼特写。翘边渗血的胶布从此贴到末镜。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><div class="pending">尚未生成<br>图片 / 视频</div></div>
+  <div class="meta">
+    <div class="row"><span class="num">011</span><h3>长鸣，没人来</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_02</span>
+      </div>
+    <p>把「没人在意」从感觉变成事实：仪器报警了，回应它的只有走廊里的笑声和隔壁床的呼噜。中景把他、血氧仪和门口放在同一画面里。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><div class="pending">尚未生成<br>图片 / 视频</div></div>
+  <div class="meta">
+    <div class="row"><span class="num">012</span><h3>手机留下</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_02</span>
+      </div>
+    <p>最后一次可以接上和外界的那根线，他放弃了。镜头从高处俯拍被子上扣着的手机，他的身影从画面里离开。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><img src="02%20图片/分镜013_走廊，电梯.png" alt="走廊，电梯" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">013</span><h3>走廊，电梯</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_02</span>
+      <span class="badge img">图片</span></div>
+    <p>出逃的路线第一次展开。走廊安静，只有他沉重的脚步声和灯管的嗡声，和楼下急诊的亮堂形成对比，也预告了下一镜的嘈杂。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><div class="pending">尚未生成<br>图片 / 视频</div></div>
+  <div class="meta">
+    <div class="row"><span class="num">014</span><h3>人群从他身边漏过去</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_02</span>
+      </div>
+    <p>他在这里成了一个没人看得见的人。人群不露脸，只用虚焦的剪影和分层的2.5D人形表现，声音从一堵噪声墙慢慢收成只剩他一个人的脚步声。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><div class="pending">尚未生成<br>图片 / 视频</div></div>
+  <div class="meta">
+    <div class="row"><span class="num">015</span><h3>回望医院</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_03</span>
+      </div>
+    <p>离开的门槛。他回头看医院，不是舍不得，而是确认这地方跟他已经没关系了。旁白给出这一段的态度。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><img src="02%20图片/分镜016_踩上第一格.png" alt="踩上第一格" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">016</span><h3>踩上第一格</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_03</span>
+      <span class="badge img">图片</span></div>
+    <p>斑马线回环的伏笔镜，优先级最高。特写拖鞋落在彩格上，再拉出桩子和标牌这一组形状，让玩家在片尾能认出来。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><img src="02%20图片/分镜017_往左，往右，停两秒.png" alt="往左，往右，停两秒" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">017</span><h3>往左，往右，停两秒</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_03</span>
+      <span class="badge img">图片</span></div>
+    <p>老毛病露头：左右之问。正面中近景，用他的头部转动和停顿讲清楚，为片尾「不再张望」立好参照。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><img src="02%20图片/分镜018_双数，就它了.png" alt="双数，就它了" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">018</span><h3>双数，就它了</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_03</span>
+      <span class="badge img">图片</span></div>
+    <p>巧合落到具体的空间里：往下进地铁，还是上眼前这辆车。他把悬着的脚收了回来，这就是他的选择。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><div class="pending">尚未生成<br>图片 / 视频</div></div>
+  <div class="meta">
+    <div class="row"><span class="num">019</span><h3>上车请扫码</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_03</span>
+      </div>
+    <p>留在床上的手机在这里产生后果：他没法付钱。被看见又被放过，这份「自由」其实是被落下。机位放在车厢里，从乘客的视点看前门。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 2 集 大爷我不干了">
+  <div class="media"><div class="pending">尚未生成<br>图片 / 视频</div></div>
+  <div class="meta">
+    <div class="row"><span class="num">020</span><h3>靠窗，门合上</h3></div>
+    <div class="tags"><span>第 2 集 大爷我不干了</span> <span>sc_04</span>
+      </div>
+    <p>他第一次没有半路折返：车门在他身后关上。机位从后排往前拍，他坐进来占据前景，远处的前门合上，作为这一段的收束。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜021_一站一站，眼皮往下坠.png" alt="一站一站，眼皮往下坠" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">021</span><h3>一站一站，眼皮往下坠</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_04</span>
+      <span class="badge img">图片</span></div>
+    <p>用站站停靠交代时间在走、人在流动，他的邻座始终空着。犯困是在躲，他自己也承认了。机位比shot_020更近，从过道侧面拍他和空邻座。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><video controls preload="none" playsinline poster="02%20图片/首帧_分镜022_算账.jpg"><source src="03%20视频/分镜022_算账.mp4" type="video/mp4"></video></div>
+  <div class="meta">
+    <div class="row"><span class="num">022</span><h3>算账</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_04</span>
+      <span class="badge">视频</span></div>
+    <p>算账这一拍的功能是暴露他的秘密：越算越踏实，算到最后是「跟没来过一样」。画面只盯着他的手，手指停下就是这笔账的结论。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜023_玻璃里的巷口.png" alt="玻璃里的巷口" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">023</span><h3>玻璃里的巷口</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_04</span>
+      <span class="badge img">图片</span></div>
+    <p>童年巷口的闪回放在车窗倒影里，不另开场景。小男孩左右张望再折回，给片尾的「不再张望」埋伏笔。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜024_这回车都开了.png" alt="这回车都开了" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">024</span><h3>这回车都开了</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_04</span>
+      <span class="badge img">图片</span></div>
+    <p>他把这次出逃认定为「不一样」，代价是交出路线的控制权。磕玻璃的「咚」作为声音桥，下一镜接深渊的风声。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜025_空车，深渊.png" alt="空车，深渊" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">025</span><h3>空车，深渊</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_05</span>
+      <span class="badge img">图片</span></div>
+    <p>世界规则变了：机位改成稳定的广角，从后部纵深拍整节空车厢，他在前景显得很小。他第一次开口求人，只是试探。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜026_落下一个.png" alt="落下一个" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">026</span><h3>落下一个</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_05</span>
+      <span class="badge img">图片</span></div>
+    <p>全片的情绪峰值，也是唯一一次声音劈开。他破了不开口求人的规矩，暴露出自己怕被落下。机位在他前方随他后退，拍他朝镜头走来的脸。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜027_没人开车.png" alt="没人开车" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">027</span><h3>没人开车</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_05</span>
+      <span class="badge img">图片</span></div>
+    <p>揭示：车根本没人开，求人这条路断了。从他肩后看空驾驶座，让观众跟他同时看到。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜028_强光吞没.png" alt="强光吞没" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">028</span><h3>强光吞没</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_05</span>
+      <span class="badge img">图片</span></div>
+    <p>现实进入超现实的门槛。光敏安全：只做一次0.8秒的平滑渐亮，绝不频闪。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜029_丁达尔，和那条路.png" alt="丁达尔，和那条路" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">029</span><h3>丁达尔，和那条路</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_06</span>
+      <span class="badge img">图片</span></div>
+    <p>斑马线回环的揭示。机位稳定，广角，色彩饱和。格子、桩子、标牌必须原样复用shot_016的锁定资产。</p>
+  </div>
+</article>
+<article class="card" data-ep="第 3 集 这回车都开了">
+  <div class="media"><img src="02%20图片/分镜030_迈出去.png" alt="迈出去" loading="lazy"></div>
+  <div class="meta">
+    <div class="row"><span class="num">030</span><h3>迈出去</h3></div>
+    <div class="tags"><span>第 3 集 这回车都开了</span> <span>sc_06</span>
+      <span class="badge img">图片</span></div>
+    <p>人物转变的完成：同一站位，同样的正面机位，对照shot_017的左右张望，这一次头不转。末尾画面落在游戏背后机位，游戏UI「↑ 迈出去」与震动由游戏端叠加，不在视频画面里生成。</p>
+  </div>
+</article>
+  </div>
+</section>
+<section id="characters"><h2>角色</h2><div class="sub">形象图与人设见「04 角色设定」</div><div class="tiles"><figure><div class="pic portrait"><img src="02%20图片/角色_01_他（主角，片中不报姓名）.png" alt="他（主角，片中不报姓名）" loading="lazy"></div><figcaption><b>他（主角，片中不报姓名）</b></figcaption></figure>
+<figure><div class="pic portrait"><img src="02%20图片/角色_02_老韩（隔壁床病人）.png" alt="老韩（隔壁床病人）" loading="lazy"></div><figcaption><b>老韩（隔壁床病人）</b></figcaption></figure>
+<figure><div class="pic portrait"><img src="02%20图片/角色_03_小周（值班护士）.png" alt="小周（值班护士）" loading="lazy"></div><figcaption><b>小周（值班护士）</b></figcaption></figure></div></section>
+<section id="props"><h2>道具</h2><div class="sub">见「05 道具设定」</div><div class="tiles"><figure><div class="pic square"><img src="02%20图片/道具_01_吊瓶与输液针.png" alt="吊瓶与输液针" loading="lazy"></div><figcaption><b>吊瓶与输液针</b><span>什么道具：时间倒计时与出逃的身体证据</span></figcaption></figure>
+<figure><div class="pic square"><img src="02%20图片/道具_02_血氧监测仪.png" alt="血氧监测仪" loading="lazy"></div><figcaption><b>血氧监测仪</b><span>什么道具：贯穿全片的声音母题与悬念钩子</span></figcaption></figure>
+<figure><div class="pic square"><img src="02%20图片/道具_03_主角的手机（「吉祥三宝」群）.png" alt="主角的手机（「吉祥三宝」群）" loading="lazy"></div><figcaption><b>主角的手机（「吉祥三宝」群）</b><span>什么道具：关系线索与被主动切断的联系</span></figcaption></figure>
+<figure><div class="pic square"><img src="02%20图片/道具_04_86路公交车（含自转方向盘）.png" alt="86路公交车（含自转方向盘）" loading="lazy"></div><figcaption><b>86路公交车（含自转方向盘）</b><span>什么道具：把他带离现实、无法折返的载具</span></figcaption></figure></div></section>
+<section id="scenes"><h2>场景</h2><div class="sub">见「06 场景设定」</div><div class="tiles"><figure><div class="pic wide"><img src="02%20图片/场景_01_病房.png" alt="病房" loading="lazy"></div><figcaption><b>病房</b><span>场景 01</span></figcaption></figure>
+<figure><div class="pic wide"><img src="02%20图片/场景_02_医院走廊与急诊大厅.png" alt="医院走廊与急诊大厅" loading="lazy"></div><figcaption><b>医院走廊与急诊大厅</b><span>场景 02</span></figcaption></figure>
+<figure><div class="pic wide"><img src="02%20图片/场景_03_医院大门口与彩色人行横道.png" alt="医院大门口与彩色人行横道" loading="lazy"></div><figcaption><b>医院大门口与彩色人行横道</b><span>场景 03</span></figcaption></figure>
+<figure><div class="pic wide"><img src="02%20图片/场景_04_桃园地铁站F口街边公交站.png" alt="桃园地铁站F口街边公交站" loading="lazy"></div><figcaption><b>桃园地铁站F口街边公交站</b><span>场景 04</span></figcaption></figure>
+<figure><div class="pic wide"><img src="02%20图片/场景_05_86路公交车车厢.png" alt="86路公交车车厢" loading="lazy"></div><figcaption><b>86路公交车车厢</b><span>场景 05</span></figcaption></figure>
+<figure><div class="pic wide"><img src="02%20图片/场景_06_异世界森林与彩色格子路.png" alt="异世界森林与彩色格子路" loading="lazy"></div><figcaption><b>异世界森林与彩色格子路</b><span>场景 06</span></figcaption></figure></div></section>
+<footer>图片与视频为 Yoroll 项目内原始文件，文案按原文导出。本页面纯本地，双击即可浏览。</footer>
+</body></html>
